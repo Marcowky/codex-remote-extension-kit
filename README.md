@@ -1,4 +1,4 @@
-# Server Codex Extension Tool
+# Codex Remote Extension Kit
 
 一组用于 VS Code Codex 扩展的辅助脚本，解决远程 VS Code Server 在受限网络环境下无法联网/认证的问题：复制 `auth.json`，并为扩展二进制注入代理。所有命令在仓库根目录执行。
 
