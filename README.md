@@ -1,6 +1,7 @@
 # Codex Remote Extension Kit
 
 一组用于 VS Code Codex 扩展的辅助脚本，解决远程 VS Code Server 在受限网络环境下无法联网/认证的问题：复制 `auth.json`，并为扩展二进制注入代理。所有命令在仓库根目录执行。
+本仓库基于 [Codex 官方 repo](https://github.com/openai/codex) 登录与联网问题讨论：[#2414](https://github.com/openai/codex/issues/2414) 与 [#2939](https://github.com/openai/codex/issues/2939)。
 
 ## 适用场景
 - 远程 VS Code Server 无法直接访问外网，需要通过本地/堡垒机代理。
